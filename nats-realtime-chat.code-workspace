@@ -1,0 +1,26 @@
+{
+	"folders": [
+		{
+			"path": "auth-service"
+		},
+		{
+			"path": "history-service"
+		},
+		{
+			"path": "api"
+		},
+		{
+			"path": "."
+		},
+		{
+			"path": "nats"
+		},
+		{
+			"path": "next-ui"
+		},
+		{
+			"path": "db"
+		}
+	],
+	"settings": {}
+}
